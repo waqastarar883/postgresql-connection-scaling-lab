@@ -1,0 +1,11 @@
+"labuser" "md5HASH"
+
+/***** this block is only for info purpose
+SELECT rolpassword
+FROM pg_authid
+WHERE rolname = 'labuser';
+
+(as postgres superuser)
+
+You’ll see actual stored hash format.
+/***
